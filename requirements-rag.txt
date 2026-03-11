@@ -1,0 +1,10 @@
+groq>=0.11.0
+sentence-transformers>=3.0.1
+faiss-cpu>=1.8.0.post1
+numpy>=1.26.4
+python-dotenv>=1.0.1
+streamlit>=1.37.1
+easyocr>=1.7.1
+Pillow>=10.4.0
+datasets>=2.21.0
+pix2tex>=0.1.4
